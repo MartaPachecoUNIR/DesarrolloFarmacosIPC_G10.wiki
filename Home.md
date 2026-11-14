@@ -4,7 +4,7 @@ Bienvenido a DesarrolloFarmacosIPC_G10 wiki! El proyecto que trata sobre las eta
 - AlphaFold
 - IA generativa
 - Docking cribado
-- Toxicidad (ADMET)
+- Toxicidad (LADMET)
 
 Se pretende simular el descubrimiento de nuevas moléculas capaces de interaccionar con las dianas terapéuticas con el objetivo de facilitar el desarrollo de un nuevo fármaco en la fase experimental.
 
